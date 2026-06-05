@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --border-primarycolor:light-dark(rgba(31, 30, 29, 0.3), rgba(222, 220, 209, 0.3));
+    --textcolor:light-dark(rgba(20, 20, 19, 1), rgba(250, 249, 245, 1));
+    --bgcolor:light-dark(rgba(245, 244, 237, 1), rgba(38, 38, 36, 1));
+    --headingcolor:light-dark(rgba(61, 61, 58, 1), rgba(194, 192, 182, 1));
+    --btn-hover-color:rgb(218, 208, 208);
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Cambria;
+}
+.container{
+    max-width: 300px;
+    width: 100%;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem;
+    border: 0.5px solid var(--border-primarycolor);
+    border-radius: 10px;
+}
+.heading{
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--headingcolor);
+}
+.timer{
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--textcolor);
+}
+.stopwatch-button{
+    display: flex;
+    gap: 1rem;
+}
+.button{
+    padding: 0.5rem 1.3rem;
+    background-color: white;
+    font-size: 1rem;
+    color: var(--textcolor);
+    border: 0.5px solid var(--border-primarycolor);
+    border-radius: 10px;
+    transition: 0.15s ease;
+    flex: 1;
+}
+.button:hover{
+    cursor: pointer;
+    background-color: var(--btn-hover-color);
+}
+.lapdiv{
+    display: flex;
+    padding: 6px 10px;
+    gap: 1rem;
+    justify-content: space-between;
+    border-radius: 6px;
+    background-color: var(--bgcolor);
+    width: 100%;
+}
+.lap-display{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-height: 250px;
+    overflow-y: auto;
+}
